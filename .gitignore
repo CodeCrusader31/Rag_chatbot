@@ -1,0 +1,75 @@
+# Environment Variables
+.env
+.env.local
+.env.*.local
+*.key
+
+# API Keys and Secrets
+api_key.txt
+secrets.json
+credentials.json
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ChromaDB and Vector Stores
+chroma_db/
+chromadb/
+*.sqlite3
+*.db
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Packages
+*.egg-info/
+dist/
+build/
+wheels/
+
+# Logs
+*.log
+logs/
+
+# Cache
+.cache/
+*.cache
+
+# OS Files
+Thumbs.db
+.DS_Store
+
+# Temporary Files
+*.tmp
+*.temp
+~*
+
+# Python
+*.pyc
+*.pyo
+
+# Node (if applicable)
+node_modules/
+npm-debug.log
+
+# Downloads
+downloads/
+temp/
+tmp/
